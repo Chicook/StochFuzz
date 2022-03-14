@@ -113,3 +113,5 @@ test/*
 !test/vrrp.pcap
 !test/libjpeg.asan
 !test/seed.jpg
+config.bat
+node_modules
